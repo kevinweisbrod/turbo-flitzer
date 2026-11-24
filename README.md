@@ -1,0 +1,26 @@
+# Turbo Flitzer
+
+Ein Autorennspiel für Kinder: 56 Strecken in 7 Welten, Boss-Rennen, Tricks in der Luft,
+10 Autos und eine Werkstatt zum Umbauen. Keine Werbung, kein Internet nötig.
+
+## Dateien
+
+| Datei | Zweck |
+|---|---|
+| `www/index.html` | Das komplette Spiel in einer Datei (HTML, CSS, JavaScript, keine Bibliotheken) |
+| `artifact.html` | Dieselbe Spieldatei ohne `<html>`-Gerüst, so wie sie als Claude-Artifact veröffentlicht ist |
+| `package.json`, `capacitor.config.json` | Capacitor-Projekt, um daraus eine Android-App zu bauen |
+| `ANLEITUNG-APK.md` | Schritt für Schritt zur APK für das Handy |
+
+## Ausprobieren
+
+`www/index.html` im Browser öffnen. Steuerung am PC: Pfeiltasten zum Lenken,
+Leertaste für Turbo bzw. Trick in der Luft, Shift für den Schutzschild, P für Pause.
+
+## Als App bauen
+
+Siehe [ANLEITUNG-APK.md](ANLEITUNG-APK.md).
+
+## Spielstand
+
+Münzen, Medaillen und die Garage werden im Browser bzw. in der App (localStorage) gespeichert.

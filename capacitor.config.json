@@ -1,0 +1,8 @@
+{
+  "appId": "de.turboflitzer.spiel",
+  "appName": "Turbo Flitzer",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#101a3a"
+  }
+}
