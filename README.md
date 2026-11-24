@@ -3,6 +3,10 @@
 Ein Autorennspiel für Kinder: 56 Strecken in 7 Welten, Boss-Rennen, Tricks in der Luft,
 10 Autos und eine Werkstatt zum Umbauen. Keine Werbung, kein Internet nötig.
 
+Die Autos sind kleine 3D-Modelle, die das Spiel selbst zeichnet (Canvas 2D, ohne Bibliothek).
+Beim Lenken dreht sich das ganze Auto, die Vorderräder schlagen ein und die Räder rollen.
+In der Werkstatt steht das Auto auf einer Drehscheibe und lässt sich mit dem Finger drehen.
+
 ## Dateien
 
 | Datei | Zweck |
