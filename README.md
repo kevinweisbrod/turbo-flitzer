@@ -14,8 +14,8 @@ Ein Autorennspiel für Kinder: 56 Strecken in 7 Welten, Boss-Rennen, Tricks in d
 
 ## Ausprobieren
 
-`www/index.html` im Browser öffnen. Steuerung am PC: Pfeiltasten zum Lenken,
-Leertaste für Turbo bzw. Trick in der Luft, Shift für den Schutzschild, P für Pause.
+`www/index.html` im Browser öffnen. Am Handy: Finger halten = Gas, nach links und rechts ziehen = lenken. Am PC: Pfeiltasten links/rechts zum Lenken,
+Pfeil hoch (halten) für Gas, Leertaste für Turbo bzw. Trick in der Luft, Shift für den Schutzschild, P für Pause.
 
 ## Als App bauen
 
