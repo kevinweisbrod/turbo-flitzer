@@ -7,6 +7,10 @@ Die Autos sind kleine 3D-Modelle, die das Spiel selbst zeichnet (Canvas 2D, ohne
 Beim Lenken dreht sich das ganze Auto, die Vorderräder schlagen ein und die Räder rollen.
 In der Werkstatt steht das Auto auf einer Drehscheibe und lässt sich mit dem Finger drehen.
 
+Die Strecken sind breit und haben nur weite Kurven. Pro Rennen fahren fünf Autos. Die Streckenart wechselt
+von Stufe zu Stufe: Weite Kurven, Hügelland, Offene Strecke (ohne Leitplanken), Looping-Strecke
+und bei den Boss-Rennen eine große Runde mit allem zusammen.
+
 ## Dateien
 
 | Datei | Zweck |
