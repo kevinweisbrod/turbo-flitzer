@@ -24,6 +24,15 @@ und bei den Boss-Rennen eine große Runde mit allem zusammen.
 
 `www/index.html` im Browser öffnen. Am Handy: Finger halten = Gas, nach links und rechts ziehen = lenken. Am PC: Pfeiltasten links/rechts zum Lenken,
 Pfeil hoch (halten) für Gas, Leertaste für Turbo bzw. Trick in der Luft, Shift für den Schutzschild, P für Pause.
+Wer schon beim Countdown Gas hält, bekommt beim „LOS!“ einen Raketenstart.
+
+## Ton
+
+Der Motorsound wird im Spiel erzeugt (Web Audio, ohne Tondateien): Zündimpulse laufen mit der Drehzahl
+durch Auspuff-Resonanzen, jedes Auto hat seine eigene Motorart (Vierzylinder, Kart, Boxer, V8, V10, Elektro).
+Das Auto schaltet durch sechs Gänge, mit Fehlzündungen beim Schalten und Gaswegnehmen. Dazu kommen
+Fahrtwind, Reifenquietschen, Turbopfeifen und eine flotte Musik je Welt. Ton und Musik lassen sich im Menü
+getrennt ausschalten, die Musik auch im Pausemenü.
 
 ## Als App bauen
 
